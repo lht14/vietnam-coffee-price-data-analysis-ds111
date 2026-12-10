@@ -1,0 +1,2 @@
+﻿phien_ban,ngay_huan_luyen,du_lieu_tu,du_lieu_den,so_dong,RMSE_tren_du_lieu_huan_luyen,R2_tren_du_lieu_huan_luyen,ghi_chu
+model_20261210_20261106,2026-12-10,2026-05-29,2026-11-06,612,922.6,0.9423,Huấn luyện lại trên toàn bộ dữ liệu đến 06/11 trước khi triển khai

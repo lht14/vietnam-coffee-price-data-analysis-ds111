@@ -1,0 +1,7 @@
+﻿#,Insight,Bằng chứng,Khuyến nghị
+1,Giá thế giới (Robusta London) là yếu tố dẫn dắt giá trong nước,"Tương quan Robusta – giá nội địa ≈ 0,8; là biến thị trường duy nhất còn tương quan khi xét thay đổi theo ngày (notebook 03, 04)",Theo dõi giá Robusta phiên London đêm trước trước khi chốt giá bán/mua buổi sáng
+2,"Tỷ giá, giá dầu và thời tiết hằng ngày không ảnh hưởng trực tiếp đến giá",Tương quan biến mất khi xét thay đổi theo ngày hoặc khi tách từng tỉnh (notebook 03),"Không nên dựa vào biến động tỷ giá, giá xăng dầu hay thời tiết từng ngày để quyết định bán"
+3,Chênh lệch giá giữa các tỉnh ổn định,"So với TB 4 tỉnh: Đắk Nông +248, Đắk Lắk +91, Gia Lai +86, Lâm Đồng -425 VND/kg",Thu mua liên tỉnh: tính chênh lệch ~650 VND/kg giữa Đắk Nông và Lâm Đồng vào chi phí vận chuyển
+4,Giá có tính mùa vụ rõ,"Tăng mạnh từ đầu tháng 7, đỉnh ngày 06/08 (98,725 VND/kg), giảm dần đến tháng 11",Lập kế hoạch bán hàng tồn kho theo mùa; theo dõi sát giai đoạn tháng 7 – 8
+5,Mô hình dự đoán giá với sai số khoảng 1% giá,"RMSE 1.070 VND/kg (≈ 1,15% giá), tốt hơn cách đoán 'giá hôm nay = giá hôm trước' 11% (notebook 06)","Dùng giá dự báo làm giá tham khảo khi thương lượng, kèm biên độ ±1.000 VND/kg"
+6,Mô hình chưa đủ tin cậy để chọn thời điểm bán/mua,"Đoán đúng chiều tăng/giảm 60,6%; sai số lớn nhất khi thị trường biến động mạnh (tháng 7)",Không quyết định bán/mua chỉ dựa trên dự báo tăng/giảm của mô hình
