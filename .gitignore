@@ -1,0 +1,12 @@
+# Môi trường ảo
+.venv/
+venv/
+
+# Jupyter và Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Hệ điều hành
+Thumbs.db
+.DS_Store
