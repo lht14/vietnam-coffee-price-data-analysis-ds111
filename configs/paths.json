@@ -1,0 +1,19 @@
+{
+  "raw_dir": "data/raw",
+  "progress_dir": "data/raw",
+  "raw_files": {
+    "coffee": "data/raw/nong_san_raw.csv",
+    "exchange": "data/raw/exchange_usd_history.csv",
+    "commodities": "data/raw/commodities_api_raw_v2.csv",
+    "commodities_selected": "data/raw/commodities_history_v2.csv",
+    "fuel": "data/raw/fuel_history_new.csv",
+    "weather": "data/raw/weather_history_new.csv"
+  },
+  "processed_files": {
+    "integrated": "data/processed/coffee_analytics.csv",
+    "abt": "data/processed/coffee_abt.csv"
+  },
+  "features_config": "configs/features.json",
+  "models_dir": "models",
+  "dashboard_dir": "dashboard"
+}

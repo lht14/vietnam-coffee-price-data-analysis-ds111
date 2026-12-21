@@ -1,0 +1,209 @@
+{
+  "config": {
+    "endpoint": "weather",
+    "start": "2026-04-23",
+    "end": "2026-11-06",
+    "chunk_days": 60,
+    "cities": {
+      "Gia Lai": "Pleiku",
+      "Lâm Đồng": "Đà Lạt",
+      "Đắk Lắk": "Buôn Ma Thuột",
+      "Đắk Nông": "Gia Nghĩa"
+    }
+  },
+  "pending": [],
+  "done": [
+    {
+      "start": "2026-04-23",
+      "end": "2026-06-21",
+      "params": {
+        "city": "Pleiku"
+      },
+      "metadata": {
+        "target_region": "Gia Lai",
+        "requested_city": "Pleiku"
+      },
+      "saved_rows": 32
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-08-20",
+      "params": {
+        "city": "Pleiku"
+      },
+      "metadata": {
+        "target_region": "Gia Lai",
+        "requested_city": "Pleiku"
+      },
+      "saved_rows": 60
+    },
+    {
+      "start": "2026-08-21",
+      "end": "2026-10-19",
+      "params": {
+        "city": "Pleiku"
+      },
+      "metadata": {
+        "target_region": "Gia Lai",
+        "requested_city": "Pleiku"
+      },
+      "saved_rows": 58
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-06",
+      "params": {
+        "city": "Pleiku"
+      },
+      "metadata": {
+        "target_region": "Gia Lai",
+        "requested_city": "Pleiku"
+      },
+      "saved_rows": 18
+    },
+    {
+      "start": "2026-04-23",
+      "end": "2026-06-21",
+      "params": {
+        "city": "Đà Lạt"
+      },
+      "metadata": {
+        "target_region": "Lâm Đồng",
+        "requested_city": "Đà Lạt"
+      },
+      "saved_rows": 46
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-08-20",
+      "params": {
+        "city": "Đà Lạt"
+      },
+      "metadata": {
+        "target_region": "Lâm Đồng",
+        "requested_city": "Đà Lạt"
+      },
+      "saved_rows": 60
+    },
+    {
+      "start": "2026-08-21",
+      "end": "2026-10-19",
+      "params": {
+        "city": "Đà Lạt"
+      },
+      "metadata": {
+        "target_region": "Lâm Đồng",
+        "requested_city": "Đà Lạt"
+      },
+      "saved_rows": 58
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-06",
+      "params": {
+        "city": "Đà Lạt"
+      },
+      "metadata": {
+        "target_region": "Lâm Đồng",
+        "requested_city": "Đà Lạt"
+      },
+      "saved_rows": 18
+    },
+    {
+      "start": "2026-04-23",
+      "end": "2026-06-21",
+      "params": {
+        "city": "Buôn Ma Thuột"
+      },
+      "metadata": {
+        "target_region": "Đắk Lắk",
+        "requested_city": "Buôn Ma Thuột"
+      },
+      "saved_rows": 32
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-08-20",
+      "params": {
+        "city": "Buôn Ma Thuột"
+      },
+      "metadata": {
+        "target_region": "Đắk Lắk",
+        "requested_city": "Buôn Ma Thuột"
+      },
+      "saved_rows": 60
+    },
+    {
+      "start": "2026-08-21",
+      "end": "2026-10-19",
+      "params": {
+        "city": "Buôn Ma Thuột"
+      },
+      "metadata": {
+        "target_region": "Đắk Lắk",
+        "requested_city": "Buôn Ma Thuột"
+      },
+      "saved_rows": 58
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-06",
+      "params": {
+        "city": "Buôn Ma Thuột"
+      },
+      "metadata": {
+        "target_region": "Đắk Lắk",
+        "requested_city": "Buôn Ma Thuột"
+      },
+      "saved_rows": 18
+    },
+    {
+      "start": "2026-04-23",
+      "end": "2026-06-21",
+      "params": {
+        "city": "Gia Nghĩa"
+      },
+      "metadata": {
+        "target_region": "Đắk Nông",
+        "requested_city": "Gia Nghĩa"
+      },
+      "saved_rows": 32
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-08-20",
+      "params": {
+        "city": "Gia Nghĩa"
+      },
+      "metadata": {
+        "target_region": "Đắk Nông",
+        "requested_city": "Gia Nghĩa"
+      },
+      "saved_rows": 60
+    },
+    {
+      "start": "2026-08-21",
+      "end": "2026-10-19",
+      "params": {
+        "city": "Gia Nghĩa"
+      },
+      "metadata": {
+        "target_region": "Đắk Nông",
+        "requested_city": "Gia Nghĩa"
+      },
+      "saved_rows": 58
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-11-06",
+      "params": {
+        "city": "Gia Nghĩa"
+      },
+      "metadata": {
+        "target_region": "Đắk Nông",
+        "requested_city": "Gia Nghĩa"
+      },
+      "saved_rows": 18
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "config": {
+    "endpoint": "fuel",
+    "start": "2026-04-23",
+    "end": "2026-11-06",
+    "chunk_days": 14,
+    "cities": {}
+  },
+  "pending": [],
+  "done": [
+    {
+      "start": "2026-04-23",
+      "end": "2026-05-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 24
+    },
+    {
+      "start": "2026-05-07",
+      "end": "2026-05-20",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 148
+    },
+    {
+      "start": "2026-05-21",
+      "end": "2026-06-03",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 208
+    },
+    {
+      "start": "2026-06-04",
+      "end": "2026-06-17",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 200
+    },
+    {
+      "start": "2026-06-18",
+      "end": "2026-07-01",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 168
+    },
+    {
+      "start": "2026-07-02",
+      "end": "2026-07-15",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 112
+    },
+    {
+      "start": "2026-07-16",
+      "end": "2026-07-29",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 144
+    },
+    {
+      "start": "2026-07-30",
+      "end": "2026-08-12",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 168
+    },
+    {
+      "start": "2026-08-13",
+      "end": "2026-08-26",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 128
+    },
+    {
+      "start": "2026-08-27",
+      "end": "2026-09-09",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 136
+    },
+    {
+      "start": "2026-09-10",
+      "end": "2026-09-23",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 168
+    },
+    {
+      "start": "2026-09-24",
+      "end": "2026-10-07",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 168
+    },
+    {
+      "start": "2026-10-08",
+      "end": "2026-10-21",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 200
+    },
+    {
+      "start": "2026-10-22",
+      "end": "2026-11-04",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 224
+    },
+    {
+      "start": "2026-11-05",
+      "end": "2026-11-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 32
+    }
+  ]
+}

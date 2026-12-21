@@ -1,0 +1,103 @@
+{
+  "config": {
+    "endpoint": "exchange",
+    "start": "2026-04-23",
+    "end": "2026-11-06",
+    "chunk_days": 30,
+    "cities": {}
+  },
+  "pending": [],
+  "done": [
+    {
+      "start": "2026-04-23",
+      "end": "2026-05-22",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 29
+    },
+    {
+      "start": "2026-05-23",
+      "end": "2026-06-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 28
+    },
+    {
+      "start": "2026-06-07",
+      "end": "2026-06-21",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-06-22",
+      "end": "2026-07-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-07-07",
+      "end": "2026-07-21",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-07-22",
+      "end": "2026-08-05",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-08-06",
+      "end": "2026-08-20",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-08-21",
+      "end": "2026-09-04",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 26
+    },
+    {
+      "start": "2026-09-05",
+      "end": "2026-09-19",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-09-20",
+      "end": "2026-10-04",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-10-05",
+      "end": "2026-10-19",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 30
+    },
+    {
+      "start": "2026-10-20",
+      "end": "2026-10-28",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 18
+    },
+    {
+      "start": "2026-10-29",
+      "end": "2026-11-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 18
+    }
+  ]
+}

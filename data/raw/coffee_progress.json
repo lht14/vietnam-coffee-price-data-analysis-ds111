@@ -1,0 +1,61 @@
+{
+  "config": {
+    "endpoint": "coffee",
+    "start": "2026-04-23",
+    "end": "2026-11-06",
+    "chunk_days": 31,
+    "cities": {}
+  },
+  "pending": [],
+  "done": [
+    {
+      "start": "2026-04-23",
+      "end": "2026-05-23",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 64
+    },
+    {
+      "start": "2026-05-24",
+      "end": "2026-06-23",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 240
+    },
+    {
+      "start": "2026-06-24",
+      "end": "2026-07-24",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 199
+    },
+    {
+      "start": "2026-07-25",
+      "end": "2026-08-24",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 229
+    },
+    {
+      "start": "2026-08-25",
+      "end": "2026-09-24",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 197
+    },
+    {
+      "start": "2026-09-25",
+      "end": "2026-10-25",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 244
+    },
+    {
+      "start": "2026-10-26",
+      "end": "2026-11-06",
+      "params": {},
+      "metadata": {},
+      "saved_rows": 96
+    }
+  ]
+}

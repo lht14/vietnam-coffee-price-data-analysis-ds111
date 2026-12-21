@@ -1,0 +1,64 @@
+{
+  "target": "coffee_price_vnd_kg",
+  "target_alt": "target_price_change",
+  "features_numeric": [
+    "price_lag1",
+    "price_ma7_prev",
+    "price_change_lag1",
+    "robusta_change_lag1",
+    "robusta_vnd_kg_lag1",
+    "usd_transfer_lag1",
+    "diesel_lag1",
+    "brent_lag1",
+    "temperature_lag1",
+    "humidity_lag1"
+  ],
+  "features_categorical": [
+    "region",
+    "weather_group_lag1",
+    "day_of_week"
+  ],
+  "features_flags": [
+    "market_missing_lag1",
+    "robusta_missing_lag1",
+    "weather_fetched_0h_lag1"
+  ],
+  "weather_features": [
+    "temperature_lag1",
+    "humidity_lag1",
+    "weather_group_lag1",
+    "weather_fetched_0h_lag1"
+  ],
+  "split_date": "2026-09-21",
+  "train_range": [
+    "2026-05-28",
+    "2026-09-21"
+  ],
+  "test_range": [
+    "2026-09-22",
+    "2026-11-06"
+  ],
+  "dropped_features": {
+    "price_lag2": "price_change_lag1 = price_lag1 − price_lag2 nên ba biến cộng tuyến hoàn toàn; thông tin vẫn được giữ qua price_lag1 và price_change_lag1. Cũng tương quan 0,91 với price_ma7_prev",
+    "robusta_lag1": "Gần trùng robusta_vnd_kg_lag1 (Spearman 0,99); giữ bản VND/kg vì cùng đơn vị với giá nội địa",
+    "usd_spread_lag1": "Không có bằng chứng liên quan đến giá (thay đổi theo phiên: Spearman −0,07, p = 0,478); không đổi trên tập kiểm thử; tương quan với giá trễ nhiều khả năng do cùng xu hướng thời gian",
+    "weather_fetch_hour_lag1": "Gần trùng weather_fetched_0h_lag1 (Spearman −1,00); giữ cờ 0/1 vì đơn giản hơn",
+    "days_since_prev": "Phương sai thấp: giá trị 1 chiếm 95,4% tập huấn luyện; không đổi trên tập kiểm thử",
+    "usd_buy_vnd": "Trùng thông tin với usd_transfer_vnd (chuyển khoản = mua + 30)",
+    "usd_sell_vnd": "Gần trùng thông tin với usd_transfer_vnd (giá bán và giá mua tương quan 0,98)",
+    "usd_transfer_vnd": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "diesel_price": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "robusta_price_usd_tonne": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "brent_price_usd_barrel": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "market_missing": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "robusta_missing": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "temperature_c": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "humidity_pct": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "weather_conditions": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "weather_group": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "weather_fetch_hour": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "weather_fetched_0h": "Giá trị của chính phiên t, chưa biết khi dự báo; chỉ dùng giá trị phiên trước",
+    "weather_fetch_date": "Chỉ dùng để kiểm tra rò rỉ dữ liệu",
+    "month": "Tháng 10–11 không có trong tập huấn luyện; chỉ lưu để mô tả và làm dashboard"
+  }
+}
