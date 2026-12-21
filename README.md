@@ -144,6 +144,7 @@ vào thư mục `notebook/` rồi chạy `nbconvert` như trên.
 - `SEED = 42` cho Random Forest. Các bước có yếu tố ngẫu nhiên ở NB03 và NB04 (che dữ liệu để thử cách điền khuyết, lấy mẫu, `regplot`) cũng cố định seed 42.
 - Random Forest dùng `n_jobs = 1` để phép cộng dự đoán của các cây theo thứ tự cố định, kết quả tái lập được từng chữ số.
 - Phiên bản thư viện ghi trong `requirements.txt`.
+- Chạy lại NB02 → NB07 cho ra cùng file dữ liệu và mô hình (đã kiểm tra md5).
 
 ## 8. Tra cứu: hình và bảng trong báo cáo
 
