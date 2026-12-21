@@ -1,0 +1,18 @@
+# Môi trường chạy: Python 3.13.15 (.venv). Phiên bản lấy đúng từ môi trường này.
+
+# Phân tích dữ liệu và mô hình: các thư viện được import trong NB02–NB07
+pandas==3.0.6
+numpy==2.5.3
+matplotlib==3.11.2
+seaborn==0.13.2
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+ipython==9.17.1
+
+# Thu thập dữ liệu qua API: chỉ NB01 dùng
+requests==2.34.2
+
+# Chạy notebook (không import trong code)
+ipykernel==7.4.0
+nbconvert==7.17.2
