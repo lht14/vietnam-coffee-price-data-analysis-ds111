@@ -1,4 +1,4 @@
-"""Các hàm cho 5 bước xử lý dữ liệu (NB04) và hàm tạo đặc trưng (dùng chung NB04, NB07)."""
+"""Các hàm cho 5 bước xử lý dữ liệu (NB04) và hàm tạo đặc trưng (dùng chung NB04, NB06)."""
 import pandas as pd
 
 from src.config import KEY, MARKET
