@@ -15,5 +15,8 @@
   },
   "features_config": "configs/features.json",
   "models_dir": "models",
-  "dashboard_dir": "dashboard"
+  "dashboard_dir": "dashboard",
+  "best_config": "configs/best_config.json",
+  "data_dictionary": "configs/tu_dien_du_lieu.json",
+  "workbook": "workbook/DS111_Nhom08_Workbook.xlsx"
 }
