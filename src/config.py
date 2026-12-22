@@ -42,7 +42,8 @@ def setup(decimals=2):
     pd.set_option("display.max_columns", 50)
     pd.set_option("display.max_colwidth", None)
     pd.set_option("display.float_format", lambda x: f"{x:,.{decimals}f}")
-    plt.rcParams.update({"figure.dpi": 110, "axes.titleweight": "bold", "axes.grid": True, "grid.alpha": 0.3})
+    plt.rcParams.update({"figure.dpi": 110, "axes.titleweight": "bold", "axes.grid": True, "grid.alpha": 0.3,
+                         "axes.axisbelow": True})
 
 
 def vn_num(x, digits=None):
