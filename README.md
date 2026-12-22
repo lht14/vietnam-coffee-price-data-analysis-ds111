@@ -13,7 +13,7 @@ Dự án học tập môn **DS111 – Phân tích Dữ liệu**
 rồi dự đoán giá từng tỉnh cho phiên kế tiếp và so sánh với cách lấy giá phiên trước làm dự báo.
 
 **Báo cáo:** file báo cáo (Nhom08_Bao_cao, bản 2 ngày 18/12/2026) lưu ngoài repo. Trong notebook, cell tạo ra mỗi hình
-và bảng có ghi "Bảng X / Hình X trong báo cáo" (xem mục 8). Đề xuất sửa báo cáo theo yêu cầu giảng viên: `docs/DE_XUAT_SUA_BAO_CAO.md`.
+và bảng có ghi "Bảng X / Hình X trong báo cáo" (xem mục 8).
 
 Quy trình phân tích dựa trên **CRISP-DM** gồm 6 giai đoạn: Business Understanding, Data Understanding, Data Preparation, Modeling, Evaluation và Deployment.
 
