@@ -1,5 +1,7 @@
 """Tạo workbook DS111_Nhom08_Workbook.xlsx: kế hoạch và dữ liệu từ thô đến hoàn chỉnh.
 Chạy từ thư mục gốc dự án, sau NB02–NB06:  python -m src.workbook"""
+import sys
+
 import pandas as pd
 from openpyxl.utils import get_column_letter
 
@@ -53,6 +55,7 @@ def steps_table(raw, abt):
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8")   # để cmd của Windows in được tiếng Việt
     raw = pd.read_csv(INTEGRATED, parse_dates=["date"])
     abt = pd.read_csv(ABT, parse_dates=["date"])
     dictionary = read_json(DICTIONARY)

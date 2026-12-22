@@ -11,7 +11,7 @@ Trạng thái: ✅ đạt · 🟡 đạt một phần · ❌ chưa đạt · �
 |---|---|---|---|
 | A1 | Dữ liệu có cấu trúc, tự thu thập, 200–500 dòng là được, trên 10 thuộc tính (cố gắng 15) | 644 dòng × 12 cột tự thu thập; sau xử lý 616 × 21 | ✅ |
 | A2 | Theo CRISP-DM và có kịch bản: xác định vấn đề → thu thập → phân tích → trực quan → ra quyết định | Bảng "Từ vấn đề đến quyết định" ở cuối NB06, có 4 quyết định cụ thể | ✅ |
-| A3 | Đồ án dưới 1.000 dòng code | Từ 1.877 xuống **1.472 dòng** (1.220 nếu không tính NB01). Chưa đạt; xem README mục 9 | ❌ |
+| A3 | Đồ án dưới 1.000 dòng code | Từ 1.877 xuống **1.474 dòng** (1.222 nếu không tính NB01). Chưa đạt; xem README mục 9 | ❌ |
 | A4 | Triển khai theo dạng module (điểm cộng) | `src/config.py`, `prepare.py`, `model.py`, `plots.py`, `workbook.py`; đường dẫn, `vn_num` và phép tạo đặc trưng chỉ còn một nơi | ✅ |
 | A5 | Code bám sát báo cáo | Đã bỏ các phân tích NB03 không có trong báo cáo; phần bổ sung mới cần đưa vào báo cáo theo `docs/DE_XUAT_SUA_BAO_CAO.md` | 🟡 |
 | A6 | Có workbook thể hiện kế hoạch từ dữ liệu thô đến hoàn chỉnh, kèm readme và các sheet | `workbook/DS111_Nhom08_Workbook.xlsx`, 9 sheet, tạo bằng `python -m src.workbook`; ngày tháng và người làm NB04 còn `[NHÓM ĐIỀN]` | ✅ |

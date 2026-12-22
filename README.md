@@ -209,8 +209,8 @@ Phần bổ sung theo yêu cầu giảng viên (chưa có trong báo cáo bản 
 | `06_evaluation` | 144 | 178 |
 | `07_deployment` (đã bỏ, phần cần giữ chuyển vào NB06) | 216 | 0 |
 | `src/` (config, prepare, model, plots) | 0 | 210 |
-| `src/workbook.py` | 0 | 82 |
-| **Tổng** | **1.877** | **1.472** |
+| `src/workbook.py` | 0 | 84 |
+| **Tổng** | **1.877** | **1.474** |
 
 ---
 
