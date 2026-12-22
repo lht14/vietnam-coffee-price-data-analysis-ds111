@@ -1,0 +1,39 @@
+{
+  "tich_hop": {
+    "date": "Ngày ghi nhận dữ liệu.",
+    "region": "Tỉnh ghi nhận: Gia Lai, Lâm Đồng, Đắk Lắk, Đắk Nông.",
+    "coffee_price_vnd_kg": "Biến mục tiêu: giá cà phê nội địa (VND/kg), nguồn giacaphe.com.",
+    "temperature_c": "Nhiệt độ tại thành phố đại diện cho tỉnh (°C).",
+    "humidity_pct": "Độ ẩm không khí (%).",
+    "weather_conditions": "Mô tả tình trạng thời tiết, chẳng hạn mây đen u ám, mưa nhẹ hoặc trời quang đãng.",
+    "usd_buy_vnd": "Tỷ giá USD mua vào của Vietcombank (VND).",
+    "usd_sell_vnd": "Tỷ giá USD bán ra của Vietcombank (VND).",
+    "usd_transfer_vnd": "Tỷ giá USD chuyển khoản của Vietcombank (VND).",
+    "diesel_price": "Giá dầu diesel bán lẻ trong nước; đơn vị suy ra là VND/lít từ mức giá ghi nhận.",
+    "robusta_price_usd_tonne": "Giá cà phê Robusta kỳ hạn 11/2027 trên sàn ICE London (USD/tấn).",
+    "brent_price_usd_barrel": "Giá dầu thô Brent hợp đồng front-month (USD/thùng)."
+  },
+  "abt": {
+    "date": "Ngày của phiên",
+    "region": "Địa phương (khóa, đồng thời là đặc trưng)",
+    "split": "Tập dữ liệu: train hoặc test",
+    "month": "Tháng, chỉ dùng để mô tả, không phải đặc trưng",
+    "coffee_price_vnd_kg": "Giá cà phê nội địa (VND/kg), biến mục tiêu",
+    "target_price_change": "Giá phiên này − giá phiên trước (VND/kg), biến mục tiêu phụ",
+    "price_lag1": "Giá phiên trước",
+    "price_ma7_prev": "Trung bình giá 7 phiên trước",
+    "price_change_lag1": "Thay đổi giá của phiên trước",
+    "robusta_change_lag1": "Thay đổi giá Robusta của phiên trước (VND/kg)",
+    "robusta_vnd_kg_lag1": "Giá Robusta phiên trước, quy đổi ra VND/kg",
+    "usd_transfer_lag1": "Tỷ giá USD chuyển khoản phiên trước",
+    "diesel_lag1": "Giá dầu diesel phiên trước",
+    "brent_lag1": "Giá dầu Brent phiên trước",
+    "market_missing_lag1": "Cờ: phiên trước thiếu ít nhất một giá thị trường (đã điền)",
+    "robusta_missing_lag1": "Cờ: phiên trước thiếu giá Robusta (đã điền)",
+    "temperature_lag1": "Nhiệt độ phiên trước",
+    "humidity_lag1": "Độ ẩm phiên trước",
+    "weather_group_lag1": "Nhóm thời tiết phiên trước: mưa, không mưa",
+    "weather_fetched_0h_lag1": "Cờ: dữ liệu thời tiết phiên trước được lấy lúc 0h",
+    "day_of_week": "Thứ trong tuần (0 = Thứ Hai)"
+  }
+}

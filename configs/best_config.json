@@ -1,0 +1,56 @@
+{
+  "problem_type": "Regression",
+  "target": "coffee_price_vnd_kg",
+  "main_model": "Random Forest",
+  "selected_by": "RMSE trên tập kiểm định (22 phiên cuối của tập huấn luyện)",
+  "models": {
+    "Linear Regression": {
+      "target": "coffee_price_vnd_kg",
+      "feature_set": "Không thời tiết",
+      "features": [
+        "price_lag1",
+        "price_ma7_prev",
+        "price_change_lag1",
+        "robusta_change_lag1",
+        "robusta_vnd_kg_lag1",
+        "usd_transfer_lag1",
+        "diesel_lag1",
+        "brent_lag1",
+        "region",
+        "day_of_week",
+        "market_missing_lag1",
+        "robusta_missing_lag1"
+      ],
+      "params": {},
+      "val_mse": 2308629.4206116064,
+      "val_rmse": 1519.4174609407405,
+      "val_r2": -1.0480903267701986
+    },
+    "Random Forest": {
+      "target": "target_price_change",
+      "feature_set": "Không thời tiết",
+      "features": [
+        "price_lag1",
+        "price_ma7_prev",
+        "price_change_lag1",
+        "robusta_change_lag1",
+        "robusta_vnd_kg_lag1",
+        "usd_transfer_lag1",
+        "diesel_lag1",
+        "brent_lag1",
+        "region",
+        "day_of_week",
+        "market_missing_lag1",
+        "robusta_missing_lag1"
+      ],
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 5,
+        "n_estimators": 100
+      },
+      "val_mse": 429358.1259359841,
+      "val_rmse": 655.2542452636106,
+      "val_r2": 0.6190968474200995
+    }
+  }
+}
